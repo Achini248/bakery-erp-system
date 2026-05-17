@@ -1,0 +1,161 @@
+/* Main Container */
+.modernFooter {
+    background-color: #2b1810;
+    width: 100%;
+    margin-top: auto;
+    border-top: 2px solid #d49d42;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Row (Brand & Links) */
+.footerContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* වම් පැත්තට නම, දකුණු පැත්තට ලින්ක් ටික වෙන් කරනවා */
+    align-items: center;
+    padding: 15px 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Brand Name */
+.logoText {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.logoAccent {
+    color: #d49d42;
+}
+
+/* Navigation Links Group */
+.navSection {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    /* ලින්ක් අතර දුර ටිකක් වැඩි කළා පිරුණු ගතියක් එන්න */
+    align-items: center;
+}
+
+/* Individual Links */
+.navLink {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b8a598;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background: transparent;
+}
+
+/* Hover Animation */
+.navLink:hover {
+    color: #ffffff;
+    background-color: rgba(212, 157, 66, 0.15);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navIcon {
+    color: #d49d42;
+    font-size: 1.1rem;
+}
+
+/* Bottom Bar - Copyright & Credit */
+.bottomBar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #1a0f0a;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.copyright {
+    color: #8c7a70;
+    font-size: 0.85rem;
+}
+
+.credit {
+    color: #8c7a70;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.heartIcon {
+    color: #e63946;
+    animation: heartbeat 1.2s infinite;
+}
+
+.egotechLink {
+    color: #d49d42;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 2px 8px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* Egotechworld link hover effect */
+.egotechLink:hover {
+    background-color: #d49d42;
+    color: #1a0f0a;
+    box-shadow: 0 0 10px rgba(212, 157, 66, 0.5);
+}
+
+/* Responsive (Phones) */
+@media (max-width: 768px) {
+    .footerContent {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navSection {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .bottomBar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Heartbeat Animation */
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.25);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.15);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
